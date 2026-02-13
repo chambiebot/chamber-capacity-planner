@@ -1,0 +1,2 @@
+[console_scripts]
+chamber-capacity = chamber_capacity.cli:app
